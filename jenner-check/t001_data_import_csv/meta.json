@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_data_import_csv",
+  "source_file": "Code/0_Data_Import.sas + Code/1_Data_Pre-Processing.sas + Code/2_Customer_Profiling.sas",
+  "source_blob_sha": "a8921f24a75769effe61f9d9a9f17953e2d4b05d",
+  "source_commit": "6b4ee1a908440892de3523a5bec3402430fbf56e",
+  "tier": "real_data",
+  "notes": "30-row sample of Data/Customers.csv shipped under input/. Replaces the SAS Viya /home/u62678062/sasuser.v94 FILENAME path with a relative CSV path. Combines the Customers import, the age derivation block (MDY/INTCK/DAY/MONTH), and the Age_Range categorization + PROC FREQ from scripts 0, 1, and 2."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_rfm_proc_sql",
+  "source_file": "Code/6_RFM_Data_Creation.sas",
+  "source_blob_sha": "99e7d53fb0ce555617f937bdf9b96baa2c59989d",
+  "source_commit": "6b4ee1a908440892de3523a5bec3402430fbf56e",
+  "tier": "real_data",
+  "notes": "Customers (30 rows), 48 sales invoices for those customers, basket trimmed to 200 lines, full promotions, products. Autoexec rebuilds invoice_total_value via the same basket*products*promotions pipeline the upstream uses, since this script depends on it. The PROC SQL splits frequency / monetary / last-invoice-date out as columns, with the INTCK recency computed in a follow-up DATA step. Exercises PROC SQL with INNER JOIN, MAX/COUNT/SUM, GROUP BY, plus the INTCK date function in the DATA step."
+}

@@ -1,0 +1,15 @@
+                                      Percentage of Products Sold by Each Supplier                                      
+
+                                                   The FREQ Procedure
+
+SUPPLIER_NAME        Frequency    Percent
+------------------------------------------
+Carper & Sons               14     13.21
+Dragon SA                   17     16.04
+Easy Creator                 8      7.55
+Elegance SA                 10      9.43
+Fabulo Ltd                  21     19.81
+Maestri & Maestri           11     10.38
+Selector Ltd                 1      0.94
+Toktai & Chen                7      6.60
+Viking Quality              17     16.04

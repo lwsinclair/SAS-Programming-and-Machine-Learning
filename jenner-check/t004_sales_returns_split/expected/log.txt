@@ -1,0 +1,24 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC IMPORT datafile=input/invoice.csv out=invoice
+
+NOTE: Imported 40 rows from input/invoice.csv.
+NOTE: DATA Sales
+
+
+NOTE: Read 40 rows from invoice.
+NOTE: Wrote Sales (40 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Sales
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+NOTE: PROC PRINT data=Returns
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

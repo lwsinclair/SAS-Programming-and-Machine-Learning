@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_sales_returns_split",
+  "source_file": "Code/1_Data_Pre-Processing.sas (INVOICE DIVISION block, lines 64-71)",
+  "source_blob_sha": "7eccb563759da0420f3fff3ddd41ac0a95f29a50",
+  "source_commit": "6b4ee1a908440892de3523a5bec3402430fbf56e",
+  "tier": "real_data",
+  "notes": "40-row sample of Invoice.csv (30 Sale + 10 Return). Drops the PROJECT libref and adds a trailing PROC SQL count so both output datasets are visible in the listing. Exercises a single DATA step with multiple named output destinations and conditional OUTPUT."
+}

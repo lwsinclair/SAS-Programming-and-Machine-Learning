@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_customer_format_sql",
+  "source_file": "Code/2_Customer_Profiling.sas (AGE_GROUP format + stores_visits block, lines 37-65)",
+  "source_blob_sha": "aaecf46642fa59ba269db556e02e94db69b4806d",
+  "source_commit": "6b4ee1a908440892de3523a5bec3402430fbf56e",
+  "tier": "real_data",
+  "notes": "50-row sample of Customers.csv and 100-row sample of Invoice.csv. The PROJECT libref is dropped; the age categorization is hoisted into autoexec.sas so the script body matches the upstream stores_visits block. Exercises PROC FORMAT VALUE, DATA MERGE on Customer_ID, PROC SQL COUNT/GROUP BY, INPUT()/PUT() with a custom format, and PROC SORT by computed key."
+}

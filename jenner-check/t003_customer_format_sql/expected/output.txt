@@ -1,0 +1,9 @@
+                                            Total store visits by age range                                             
+
+ AGE_RANGE  STORES_VISITS
+Very Young             11
+Young                  20
+Middle Age             29
+Mature                 17
+Old                     3
+

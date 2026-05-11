@@ -1,0 +1,31 @@
+customer_id,Last_name,First_name,Address,Country,Postal_Code,City,Region,Gender,Day_Of_Birth,Month_Of_Birth,Year_Of_Birth
+1,Johnson,Stanley,135  Waymore Blvd.,Brazil,14409,franca,SP,M,3,11,1955
+2,Cramer,Henry,9483  49th St.,Brazil,9790,sao bernardo do campo,SP,M,3,2,1981
+3,Von Brocken,Owen,2843  Drummin Lane,Brazil,1151,sao paulo,SP,M,1,10,1993
+4,Hoover,Wilhelm,135  Poplar St.,Brazil,8775,mogi das cruzes,SP,F,3,2,1975
+5,Von Stubben,Vern,2839  5th Ave.,Brazil,13056,campinas,SP,F,2,8,2017
+6,Anthony,Terry,2932  50th St.,Brazil,89254,jaragua do sul,SC,F,1,5,1992
+7,Smith,Marian,27391  Overton Dr.,Brazil,4534,sao paulo,SP,F,3,4,1967
+8,Ali,Jennifer,3489  Waverly St.,Brazil,35182,timoteo,MG,F,2,9,1992
+9,Pearl,Ramona,2384  Park Ct.,Brazil,81560,curitiba,PR,F,1,11,1976
+10,Hederson,Walter,2932  Waverly St.,Brazil,30575,belo horizonte,MG,F,1,3,1994
+11,Pearl,Winifred,8293  Polar Ave,Brazil,39400,montes claros,MG,M,2,6,1967
+12,Anthony,Arun,135  Wicker Way,Brazil,20231,rio de janeiro,RJ,M,2,11,2008
+13,Mueller,Jennifer,4839  73rd Ave.,Brazil,18682,lencois paulista,SP,M,3,1,1945
+14,Pearl,Ralph,283  Highview Blvd.,Brazil,5704,sao paulo,SP,F,2,5,2021
+15,Taft,Brad,2838  Becker Way,Brazil,95110,caxias do sul,RS,M,3,1,1977
+16,Goldbloom,Xia,3838  Mortimer Ct.,Brazil,13412,piracicaba,SP,M,2,10,1965
+17,Wellington,Melissa,2839  Seasame Ln.,Brazil,22750,rio de janeiro,RJ,M,2,1,1970
+18,Sipulski,Henry,3489  45th St.,Brazil,7124,guarulhos,SP,M,3,11,1984
+19,Winstrom,Walter,2833  39th Ave.,Brazil,5416,sao paulo,SP,M,2,6,1999
+20,Alvarez,Douglas,2843  Waverly St.,Brazil,68485,pacaja,PA,F,1,9,2020
+21,Petrov,Cassie,2939  73rd Ave.,Brazil,88034,florianopolis,SC,M,3,3,1990
+22,Hoover,Zeb,7472  Anchor St.,Brazil,74914,aparecida de goiania,GO,M,2,10,1969
+23,Roosevelt,Nels,135  23rd St.,Brazil,5713,sao paulo,SP,M,2,1,1967
+24,Allens,Nels,2839  Hwy 45,Brazil,82820,curitiba,PR,F,3,4,1967
+25,Popovich,Ralph,828  Seasame Ln.,Brazil,8225,sao paulo,SP,M,1,8,1990
+26,Sipulski,Ramona,8232  Baker Ave.,Brazil,9121,santo andre,SP,M,1,1,1991
+27,Roberts,Edward,2843  Birch St.,Brazil,74310,goiania,GO,F,2,3,1984
+28,Popovich,Xia,2843  5th Ave.,Brazil,4571,sao paulo,SP,M,1,5,1991
+29,Hokah,Ramona,283  Mycroft Ln.,Brazil,29311,cachoeiro de itapemirim,ES,M,2,8,2001
+30,Glinkov,Greg,29838  Seasame Ln.,Brazil,5528,sao paulo,SP,M,2,5,1995

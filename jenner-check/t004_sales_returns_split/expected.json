@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-05-11T23:59:00Z",
+  "_captured_run_id": "r_019e17f7c8707af0b0b7393f97d21bd0",
+  "_jenner_version": "0.14.2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Imported 40 rows from input/invoice.csv.",
+    "DATA Sales",
+    "PROC PRINT data=Sales",
+    "PROC PRINT data=Returns",
+    "PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

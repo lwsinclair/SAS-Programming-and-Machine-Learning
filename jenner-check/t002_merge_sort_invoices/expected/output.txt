@@ -1,0 +1,16 @@
+                                      Per-invoice item totals (first 10 invoices)                                       
+
+  Obs  INVOICE_ID  INVOICE_TOTAL_ITEMS
+    1           1                    7
+    2           2                    2
+    3           3                   12
+    4           4                    4
+    5           5                    1
+    6           6                   19
+    7           7                    1
+    8           8                    2
+    9           9                   12
+   10          10                    0
+
+... 10 more observations (showing 10 of 20)
+

@@ -1,0 +1,13 @@
+options obs=200;
+proc import datafile="input/basket.csv" dbms=csv out=basket replace;
+    getnames=yes;
+    guessingrows=max;
+run;
+proc import datafile="input/products.csv" dbms=csv out=products replace;
+    getnames=yes;
+    guessingrows=max;
+run;
+proc import datafile="input/promotions.csv" dbms=csv out=promotions replace;
+    getnames=yes;
+    guessingrows=max;
+run;

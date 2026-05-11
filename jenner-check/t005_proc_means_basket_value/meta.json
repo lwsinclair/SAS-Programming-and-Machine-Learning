@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_proc_means_basket_value",
+  "source_file": "Code/1_Data_Pre-Processing.sas (INVOICE TOTAL VALUE block, lines 36-61)",
+  "source_blob_sha": "7eccb563759da0420f3fff3ddd41ac0a95f29a50",
+  "source_commit": "6b4ee1a908440892de3523a5bec3402430fbf56e",
+  "tier": "real_data",
+  "notes": "Samples: 80 basket rows for invoices 1-30, 100 products, full promotions. Drops the PROJECT libref. Exercises PROC SORT, DATA MERGE on two keys (product_id then promotion_id), expression evaluation with FORMAT statement, and PROC MEANS with CLASS/VAR/OUTPUT/NWAY/NOPRINT producing a sum statistic."
+}

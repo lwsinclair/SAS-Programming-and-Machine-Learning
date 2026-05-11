@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_merge_sort_invoices",
+  "source_file": "Code/1_Data_Pre-Processing.sas (INVOICE TOTAL ITEMS block, lines 4-34)",
+  "source_blob_sha": "7eccb563759da0420f3fff3ddd41ac0a95f29a50",
+  "source_commit": "6b4ee1a908440892de3523a5bec3402430fbf56e",
+  "tier": "real_data",
+  "notes": "Basket.xlsx is exported to a small basket.csv (60 rows for invoice_ids 1-20) and Invoice.csv is trimmed to the matching 20 invoices. The PROJECT libref is dropped since this is a single-script bundle. Exercises PROC SORT, DATA MERGE with IN= flags, and PROC SQL with COUNT/GROUP BY."
+}

@@ -1,0 +1,28 @@
+                                                 First 5 sales invoices                                                 
+
+  Obs  INVOICE_ID  INVOICENO  INVOICEDATE  CUSTOMER_ID  PAYMENT_METHOD  OPERATION
+    1           1  539730     12/21/2010             1               4  Sale
+    2           2  552969     5/12/2011              1               4  Sale
+    3           3  577382     11/18/2011             1               1  Sale
+    4           4  580363     12/2/2011              1               4  Sale
+    5           5  550837     4/20/2011              2               4  Sale
+
+... 25 more observations (showing 5 of 30)
+
+                                                First 5 return invoices                                                 
+
+  Obs  INVOICE_ID  INVOICENO  INVOICEDATE  CUSTOMER_ID  PAYMENT_METHOD  OPERATION
+    1           7  C553665    5/16/2011              4               3  Return
+    2           8  C557947    6/21/2011              4               2  Return
+    3           9  C577164    11/15/2011             4               1  Return
+    4          13  C564751    8/24/2011              8               3  Return
+    5          17  C570828    10/10/2011             9               4  Return
+
+... 5 more observations (showing 5 of 10)
+
+                                                First 5 return invoices                                                 
+
+operation  total_rows
+---------  ----------
+    Sales          30
+  Returns          10

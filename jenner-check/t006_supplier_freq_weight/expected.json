@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-05-12T00:03:00Z",
+  "_captured_run_id": "r_019e17f9b1397ab3b009fb568cd1c228",
+  "_jenner_version": "0.14.2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote products_sorted (100 rows, 8 columns).",
+    "Wrote suppliers_sorted (9 rows, 2 columns).",
+    "PROC FREQ"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-05-12T00:01:00Z",
+  "_captured_run_id": "r_019e17f8c60c76f39e8952e5f7edff6d",
+  "_jenner_version": "0.14.2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "PROC MEANS",
+    "Output dataset Invoice_Total_Value has 11 observations",
+    "PROC PRINT completed: 10 observations printed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

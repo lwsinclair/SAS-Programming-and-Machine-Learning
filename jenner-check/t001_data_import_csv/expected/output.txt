@@ -1,0 +1,24 @@
+                                                   The FREQ Procedure
+
+AGE_RANGE     Frequency    Percent
+-----------------------------------
+Mature                6     24.00
+Middle Age            6     24.00
+Old                   1      4.00
+Very Young            4     16.00
+Young                 8     32.00
+
+GENDER    Frequency    Percent
+-------------------------------
+F                 8     32.00
+M                17     68.00
+
+REGION    Frequency    Percent
+-------------------------------
+GO                2      8.00
+MG                3     12.00
+PR                2      8.00
+RJ                1      4.00
+RS                1      4.00
+SC                2      8.00
+SP               14     56.00

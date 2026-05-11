@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_supplier_freq_weight",
+  "source_file": "Code/5_Suppliers_Analysis.sas (PERCENTAGE OF PRODUCTS SOLD BY SUPPLIER block, lines 1-48)",
+  "source_blob_sha": "be46f001213297fd0160d14b1d0054cca1ddf140",
+  "source_commit": "6b4ee1a908440892de3523a5bec3402430fbf56e",
+  "tier": "real_data",
+  "notes": "Same basket and products samples as t005, plus suppliers.csv extracted from Suppliers.xlsx. SKU is recast to character in autoexec so the upstream substr() call still produces a supplier_id. Exercises SUBSTR, two-stage merging, and PROC FREQ with WEIGHT."
+}
